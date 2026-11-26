@@ -162,9 +162,9 @@ the lent assets are stored in the UltLendingPool as : $yBTC($BUIDL, $OUSG, USDDe
 
 ___________________________________________
 
-- Ult Asset Security **
+- UltTVLSwap **
 
-strengthens the $CRO bonding curve along with other native assets
+this will add price protection from trading bots, profitable swap mechanics, and strengthens the $CRO bonding curve along with other valuable assets ...:
 
 UltTVLSwap storage : tvlSwapAsset($OUSG, $USDY, USDDenomination) with the interest allocated : 25% back into the UltTVLSwap, 25% to buyback $CRO, 25% to the UltLendingPool with Ult as the owner, 10% to buyback $ULT, 15% to buyback $VVS
 
