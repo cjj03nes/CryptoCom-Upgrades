@@ -152,3 +152,104 @@ the winning submission receives 80% of the MarchMadnessSubmissionPool as $USD (M
 ),
 
    
+___________________________________________
+
+- ULT Lending **
+
+(user lend assets to receive rewards in ($CRO, $ULT, or $USD)
+
+the lent assets are stored in the UltLendingPool as : $yBTC($BUIDL, $OUSG, USDDenomination) and the interests are allocated : 50% to the UltTVLSwap, 25% between the lenders (pro-rata), 10% to the UltLendingPool with ULT as the owner, 15% to buyback $CRO
+
+___________________________________________
+
+- Ult Asset Security **
+
+strengthens the $CRO bonding curve along with other native assets
+
+UltTVLSwap storage : tvlSwapAsset($OUSG, $USDY, USDDenomination) with the interest allocated : 25% back into the UltTVLSwap, 25% to buyback $CRO, 25% to the UltLendingPool with Ult as the owner, 10% to buyback $ULT, 15% to buyback $VVS
+
+The storage amount is used for priority swaps and trades :
+
+tvlSwapAsset :[
+$USD,
+$BTC,
+$CRO,
+$VVS,
+$ULTY,
+$ANT,
+$LINK,
+$NVIDIA,
+$HOOD,
+],
+
+main.priority buy :[
+
+$USD,
+$BTC,
+$CRO,
+$VVS,
+$ULTY,
+$ANT,
+$NVIDIA,
+$HOOD,
+$USDC,
+$USDT,
+],
+
+
+main.priority sell :[
+
+$USD,
+$BTC,
+$CRO,
+$VVS,
+$ULTY,
+$ANT,
+$NVIDIA,
+$HOOD,
+$USDC,
+$USDT,
+$LINK,
+],
+
+main.priority swap (swap to asset):[
+
+$USD,
+$BTC,
+$CRO,
+$VVS,
+$ULTY,
+$ANT,
+$NVIDIA,
+$HOOD,
+$USDT,
+$USDC,
+$LINK,
+],
+
+if user main.priority buy, main.priority sell, or main.priority swap including a tvlSwapAsset, then :(
+
+buy main.priority asset :(
+msg.sender[asset buying, currency buying with, amount);
+
+sell "currency buying with" to $CRO, then transfer the $CRO to the UltTvlSwap, then transfer msg.sender[asset buying, amount] from the UltTVLSwap;
+),
+
+
+sell main.priority asset:(
+msg.sender[asset selling, asset to receive, amount];
+
+transfer "asset selling" to the UltTVLSwap, then transfer (asset to receive, amount) to the msg.sender from the UltTVLSwap;
+
+),
+
+swap main.priority asset:(
+msg sender[swap from asset, swap to asset, amount];
+
+sell "swap from asset" to $CRO && transfer the $CRO to the UltTVLSwap, then transfer (swap to asset, amount) to msg.sender from the UltTVLSwap;
+
+
+
+),
+
+),
