@@ -31,8 +31,124 @@ ___________________________________________
 - ReIntroductionInteroperability **
 the new supply of tokens are (re-issued/able to be utilized) for cross-chain transactions (able to avoid gas fees)
 ___________________________________________
-- ReIntroductionAdNetwork
+- ReIntroductionAdNetwork **
 the new supply of tokens are (cleaned/become liquid ) by using ad-rev, ad-discretionaryListing fees, and ad-publishing fees to buy the new supply $CRO, then inject it into circulation as swap liquidity (place ads on crypto com wallet, cronos defi, crypto com stadium, and etc)
 ___________________________________________
-- ReIntroductionReserves
+- ReIntroductionReserves **
 the new supply of tokens are (cleaned/bought) and then stored strategically (generates revenue for Crypto Com, $CRO, Cronos, and etc)
+___________________________________________
+|
+|
+|
+
+ULT Upgrades 
+|
+|
+|
+
+- Native Token [a native token backed by $CRO in it's purest form] 
+
+default: $asset($backed by asset, $backed with asset, $USDDenomination);
+fallback: $asset($backed by asset, USDDenomination):
+
+ native token == $ULT($CRO, $OUSG, USDDenomination):(
+backed by asset = require $CRO;
+backed with asset = ($OUSG || $USDY);
+
+allocate interest :(
+transfer to Cronos Team as $USDC = 25%;
+buyback $ULT = 10%;
+buyback $VVS = 15%;
+buyback $CRO = 50%;
+
+)
+
+
+),
+___________________________________________
+
+-Upgrade "Markets" => "Foreign Markets" **
+
+Foreign Markets should be able to act as an onboard for global usage; there should be atleast 25 solid country currencies ($USD, $GBP, $EURO, $JPY, and etcetera) and 25 under-represented country currencies ($VND, $MXP, $AUDD, and etcetera) [for both international traditional bank transfers && web3 onchain transactions]
+___________________________________________
+
+- Add a "Games" tab at the bottom **
+
+p2p games versus other players :(
+
+spades,
+poker,
+blackjack,
+cards war,
+tap wars,
+trivia,
+uno,
+subway surfers,
+fortnite,
+madden,
+2k,
+
+- choose amount to wage or set custom wager and wait for players of that wage threshold
+
+- play game and game ends
+
+- if player wins then the players gets 99% of the wagePool, else if the team (require wager) wins then the wagePool is deducted 1% and the wagePool is split evenly between wageParticipants on the winningTeam
+
+- allocate 1% interest to the $CRO buyback
+),
+
+
+),
+___________________________________________
+
+- Fantasy Sports **
+
+weekly waging on [football, basketball, baseball, soccer]: 
+- teamNFT team performance,
+- teamNFT offensive performance,
+- teamNFT defensive performance,
+- playerNFT performance,
+
+/\ 
+
+- NFT are stored as $USD(backed by $OUSG, backed with $USDY, USDDenomination)
+
+- NFT are sold in a Draft based on game ratings, ESPN ratings, and statistics (1-99 overall == $1 - $99) and 10,000 available for each (d raft/lottery) pick
+
+- then sold (+25% of it's market price on the open market)
+
+- NFT are (sellable/redeemable) for 80% of it's market price on the open market
+
+
+- NFTs generate the holder's perks & rewards for each game in their lineup (paid out at the end of the season as ($USD || $USDC) /\ 
+
+- allocate interest :(
+transfer to Cronos Team as $USD : 25%,
+buyback $CRO: 25%,
+buyback $ULT: 15%,
+buyback $VVS: 10%,
+store in NFTpayoutPool as $CRO($USDY, OUSG, USDDenomination : 25%,
+),
+
+NFTpayoutPool :(
+at the end of the season after the championship game(s) -- All the NFTS will be async sold for the holder at marketPrice; and then their "active weekly lineups" will be calculated to see how much their "teamNFT", "teamNFT offensive" "teamNFT defensive", and "playerNFT" earned them while in their active lineup
+
+the NFTpayoutPool is then distributed as ($USD || $USDC) -- the remaining amount (un-allocated/not rewarded) is then split :(50% to the Cronos Team as $USD, 50% to buyback $CRO)
+
+),
+
+___________________________________________
+
+- Sports Update **
+a seasonal March Madness Bracket Tournament (starting at $1 for the first submission, then increases +$1 for each additional submission / submission amount + 1 = price to submit marchMadnessTournamentLottery 
+
+submissions should be stored in the MarchMadnessSubmissionPool as $USD($BUIDL, $OUSG, USDDenomination) and the interest allocated :( 50% to buyback $CRO, 25% to the Cronos Team as $USD, 25% back into the MarchMadnessSubmissionPool )
+
+at the end of the tournament:(
+the winning submission receives 80% of the MarchMadnessSubmissionPool as $USD (March Madness Winner), else if there are multiple winners, then 85% of the MarchMadnessSubmissionPool is split evenly among the winners as $USD (March Madness Winner)
+
+),
+
+),
+
+   
